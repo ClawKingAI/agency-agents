@@ -1,3 +1,51 @@
+<p align="center">
+  <img src="docs/showcase/banner.png" width="100%" alt="agency-agents · Choose a specialist for each step of a project.">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Repository-Public-455564?style=flat-square" alt="Repository · Public">
+  <img src="https://img.shields.io/badge/Files-Markdown-0969da?style=flat-square" alt="Files · Markdown">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ClawKingAI/agency-agents">⭐ Star this repo</a>
+  &nbsp; · &nbsp; Repository showcase · <a href="https://davidmorgan.pro/">Built by David Morgan</a>
+  &nbsp; · &nbsp; <a href="https://davidmorgan.pro/blog">Blog</a>
+</p>
+
+<p align="center">
+  <img src="docs/showcase/preview.png" width="800" alt="Landing page workflow">
+  <br><sub>Landing page workflow</sub>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=md,bash" height="38" alt="Markdown, Bash">
+</p>
+
+## Table of contents
+
+[How it works](#how-it-works) · [Commercial Services](#commercial-services) · [Getting Started](#getting-started) · [Harness compatibility](#harness-compatibility) · [Project guide](#project-guide) · [More from David Morgan](#more-from-david-morgan)
+
+## How it works
+
+Start with the work you need to deliver. Each agent file defines a role, the tasks it handles and what a useful handoff looks like. The collection comes from The Agency and its credited contributors.
+
+## Commercial Services
+
+[Contact David Morgan](https://davidmorgan.pro/card) about agent selection and team workflows.
+
+## Getting Started
+
+Read the [landing page example](examples/workflow-landing-page.md) to see how the writer, designer and developer divide one assignment.
+
+## Harness compatibility
+
+The original guide below describes integrations for several coding tools. Check its instructions for your chosen environment before installing an agent.
+
+For Claude Code, Codex, Cursor, Gemini/Antigravity, Hermes or OpenClaw, start with the relevant instructions below or supply this README as context. Only use tools and files approved for that environment. A guide alone does not establish a tested integration.
+
+## Project guide
+
 # 🎭 The Agency: AI Specialists Ready to Transform Your Workflow
 
 > **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
@@ -849,3 +897,26 @@ To everyone who has opened a PR, filed an issue, started a Discussion, or simply
 Made with ❤️ by the community, for the community
 
 </div>
+
+
+## More from David Morgan
+
+<p align="center">
+  <a href="https://davidmorgan.pro/">Website</a> &nbsp; · &nbsp;
+  <a href="https://davidmorgan.pro/blog">Blog</a> &nbsp; · &nbsp;
+  <a href="https://davidmorgan.pro/card">Digital card</a>
+</p>
+
+<p align="center">
+  <a href="https://x.com/davidmorgan_pro"><img src="https://cdn.simpleicons.org/x/828a95" width="25" height="25" alt="X"></a> &nbsp;
+  <a href="https://www.instagram.com/david_morgan_pro"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="25" height="25" alt="Instagram"></a> &nbsp;
+  <a href="https://www.linkedin.com/in/david-morgan-05a66b206/"><img src="https://skillicons.dev/icons?i=linkedin" width="25" height="25" alt="LinkedIn"></a> &nbsp;
+  <a href="https://www.tiktok.com/@david.morgan.pro"><img src="https://cdn.simpleicons.org/tiktok/828a95" width="25" height="25" alt="TikTok"></a> &nbsp;
+  <a href="https://www.youtube.com/@davidmorgan2821"><img src="https://cdn.simpleicons.org/youtube/FF0033" width="25" height="25" alt="YouTube"></a> &nbsp;
+  <a href="https://www.facebook.com/david.mo.554585"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="25" height="25" alt="Facebook"></a> &nbsp;
+  <a href="https://github.com/ClawKingAI"><img src="https://cdn.simpleicons.org/github/828a95" width="25" height="25" alt="GitHub"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ClawKingAI/agency-agents">⭐ Star this repo</a>
+</p>
