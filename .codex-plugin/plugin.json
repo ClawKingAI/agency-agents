@@ -1,0 +1,7 @@
+{
+  "name": "agency-agents",
+  "description": "A growing collection of specialized AI agent personalities with identity, workflows, and deliverables.",
+  "repository": "https://github.com/ClawKingAI/agency-agents",
+  "license": "MIT",
+  "skills": "./skills/"
+}
