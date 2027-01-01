@@ -1,0 +1,13 @@
+{
+  "name": "agency-agents-marketplace",
+  "owner": {
+    "name": "ClawKingAI"
+  },
+  "plugins": [
+    {
+      "name": "agency-agents",
+      "source": "./",
+      "description": "A growing collection of specialized AI agent personalities with identity, workflows, and deliverables."
+    }
+  ]
+}

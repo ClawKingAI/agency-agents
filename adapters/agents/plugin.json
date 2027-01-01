@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agency-agents",
+  "description": "A growing collection of specialized AI agent personalities with identity, workflows, and deliverables.",
+  "repository": "https://github.com/ClawKingAI/agency-agents",
+  "license": "MIT"
+}

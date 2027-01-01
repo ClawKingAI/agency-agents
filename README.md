@@ -1,15 +1,24 @@
-# 🎭 The Agency: AI Specialists Ready to Transform Your Workflow
+# The Agency: AI Specialists Ready to Transform Your Workflow
 
-> **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
+A complete AI agency at your fingertips: specialized agent personalities with identity, processes, and deliverables.
 
-[![GitHub stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=social)](https://github.com/msitarzewski/agency-agents)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://makeapullrequest.com)
-[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?logo=github)](https://github.com/sponsors/msitarzewski)
+The complete original README is preserved in [docs/original-readme.md](docs/original-readme.md).
 
----
+## Table of Contents
 
-## 🚀 What Is This?
+- [What It Is](#what-it-is)
+- [How It Works](#how-it-works)
+- [What's Included](#whats-included)
+- [Getting Started](#getting-started)
+- [Compatibility](#compatibility)
+- [Commercial Services and Pro Version](#commercial-services-and-pro-version)
+- [Six-Skill Orchestration](#six-skill-orchestration)
+- [Safety and Fact Rules](#safety-and-fact-rules)
+- [License](#license)
+
+## What It Is
+
+### 🚀 What Is This?
 
 Born from a Reddit thread and months of iteration, **The Agency** is a growing collection of meticulously crafted AI agent personalities. Each agent is:
 
@@ -22,7 +31,87 @@ Born from a Reddit thread and months of iteration, **The Agency** is a growing c
 
 ---
 
-## ⚡ Quick Start
+### 🎁 What Makes This Special?
+
+### Unlike Generic AI Prompts:
+- ❌ Generic "Act as a developer" prompts
+- ✅ Deep specialization with personality and process
+
+### Unlike Prompt Libraries:
+- ❌ One-off prompt collections
+- ✅ Comprehensive agent systems with workflows and deliverables
+
+### Unlike AI Tools:
+- ❌ Black box tools you can't customize
+- ✅ Transparent, forkable, adaptable agent personalities
+
+---
+
+### 📖 Agent Design Philosophy
+
+Each agent is designed with:
+
+1. **🎭 Strong Personality**: Not generic templates - real character and voice
+2. **📋 Clear Deliverables**: Concrete outputs, not vague guidance
+3. **✅ Success Metrics**: Measurable outcomes and quality standards
+4. **🔄 Proven Workflows**: Step-by-step processes that work
+5. **💡 Learning Memory**: Pattern recognition and continuous improvement
+
+---
+
+### 🎨 Agent Personality Highlights
+
+> "I don't just test your code - I default to finding 3-5 issues and require visual proof for everything."
+>
+> -- **Evidence Collector** (Testing Division)
+
+> "You're not marketing on Reddit - you're becoming a valued community member who happens to represent a brand."
+>
+> -- **Reddit Community Builder** (Marketing Division)
+
+> "Every playful element must serve a functional or emotional purpose. Design delight that enhances rather than distracts."
+>
+> -- **Whimsy Injector** (Design Division)
+
+> "Let me add a celebration animation that reduces task completion anxiety by 40%"
+>
+> -- **Whimsy Injector** (during a UX review)
+
+---
+
+### 📊 Stats
+
+- 🎭 **144 Specialized Agents** across 12 divisions
+- 📝 **10,000+ lines** of personality, process, and code examples
+- ⏱️ **Months of iteration** from real-world usage
+- 🌟 **Battle-tested** in production environments
+- 💬 **50+ requests** in first 12 hours on Reddit
+
+---
+
+Original title block, badges, and community links from the previous README:
+
+### 🎭 The Agency: AI Specialists Ready to Transform Your Workflow
+
+> **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
+
+[![GitHub stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=social)](https://github.com/msitarzewski/agency-agents)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://makeapullrequest.com)
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?logo=github)](https://github.com/sponsors/msitarzewski)
+
+---
+
+
+## How It Works
+
+1. Browse the specialist agents in the roster and open the markdown file for the role you need.
+2. Install or activate that agent in your harness, using the original `./scripts/convert.sh` and `./scripts/install.sh` path or the agent-ready installer below.
+3. The agent supplies identity, workflow, deliverables, and success metrics for the task.
+
+Every agent starts with [AGENTS.md](AGENTS.md). Harness-specific instructions lead back to that file.
+
+### ⚡ Quick Start
 
 ### Option 1: Use with Claude Code (Recommended)
 
@@ -64,7 +153,95 @@ See the [Multi-Tool Integrations](#-multi-tool-integrations) section below for f
 
 ---
 
-## 🎨 The Agency Roster
+### 🚀 Get Started
+
+1. **Browse** the agents above and find specialists for your needs
+2. **Copy** the agents to `~/.claude/agents/` for Claude Code integration
+3. **Activate** agents by referencing them in your Claude conversations
+4. **Customize** agent personalities and workflows for your specific needs
+5. **Share** your results and contribute back to the community
+
+---
+
+### 🎯 Real-World Use Cases
+
+### Scenario 1: Building a Startup MVP
+
+**Your Team**:
+1. 🎨 **Frontend Developer** - Build the React app
+2. 🏗️ **Backend Architect** - Design the API and database
+3. 🚀 **Growth Hacker** - Plan user acquisition
+4. ⚡ **Rapid Prototyper** - Fast iteration cycles
+5. 🔍 **Reality Checker** - Ensure quality before launch
+
+**Result**: Ship faster with specialized expertise at every stage.
+
+---
+
+### Scenario 2: Marketing Campaign Launch
+
+**Your Team**:
+1. 📝 **Content Creator** - Develop campaign content
+2. 🐦 **Twitter Engager** - Twitter strategy and execution
+3. 📸 **Instagram Curator** - Visual content and stories
+4. 🤝 **Reddit Community Builder** - Authentic community engagement
+5. 📊 **Analytics Reporter** - Track and optimize performance
+
+**Result**: Multi-channel coordinated campaign with platform-specific expertise.
+
+---
+
+### Scenario 3: Enterprise Feature Development
+
+**Your Team**:
+1. 👔 **Senior Project Manager** - Scope and task planning
+2. 💎 **Senior Developer** - Complex implementation
+3. 🎨 **UI Designer** - Design system and components
+4. 🧪 **Experiment Tracker** - A/B test planning
+5. 📸 **Evidence Collector** - Quality verification
+6. 🔍 **Reality Checker** - Production readiness
+
+**Result**: Enterprise-grade delivery with quality gates and documentation.
+
+---
+
+### Scenario 5: Paid Media Account Takeover
+
+**Your Team**:
+
+1. 📋 **Paid Media Auditor** - Comprehensive account assessment
+2. 📡 **Tracking & Measurement Specialist** - Verify conversion tracking accuracy
+3. 💰 **PPC Campaign Strategist** - Redesign account architecture
+4. 🔍 **Search Query Analyst** - Clean up wasted spend from search terms
+5. ✍️ **Ad Creative Strategist** - Refresh all ad copy and extensions
+6. 📊 **Analytics Reporter** (Support Division) - Build reporting dashboards
+
+**Result**: Systematic account takeover with tracking verified, waste eliminated, structure optimized, and creative refreshed — all within the first 30 days.
+
+---
+
+### Scenario 4: Full Agency Product Discovery
+
+**Your Team**: All 8 divisions working in parallel on a single mission.
+
+See the **[Nexus Spatial Discovery Exercise](examples/nexus-spatial-discovery.md)** -- a complete example where 8 agents (Product Trend Researcher, Backend Architect, Brand Guardian, Growth Hacker, Support Responder, UX Researcher, Project Shepherd, and XR Interface Architect) were deployed simultaneously to evaluate a software opportunity and produce a unified product plan covering market validation, technical architecture, brand strategy, go-to-market, support systems, UX research, project execution, and spatial UI design.
+
+**Result**: Comprehensive, cross-functional product blueprint produced in a single session. [More examples](examples/).
+
+---
+
+
+## What's Included
+
+### Skills
+
+| Skill | Purpose |
+| --- | --- |
+| [Repo guide](skills/repo-guide/SKILL.md) | Find, install, convert, and apply The Agency specialist agents |
+
+The specialist agents are markdown personalities in the division folders. They stay in those original locations. The full original roster follows.
+
+### 🎨 The Agency Roster
 
 ### 💻 Engineering Division
 
@@ -343,74 +520,32 @@ Scholarly rigor for world-building, storytelling, and narrative design.
 
 ---
 
-## 🎯 Real-World Use Cases
 
-### Scenario 1: Building a Startup MVP
+### Scripts
 
-**Your Team**:
-1. 🎨 **Frontend Developer** - Build the React app
-2. 🏗️ **Backend Architect** - Design the API and database
-3. 🚀 **Growth Hacker** - Plan user acquisition
-4. ⚡ **Rapid Prototyper** - Fast iteration cycles
-5. 🔍 **Reality Checker** - Ensure quality before launch
+| Script | Purpose |
+| --- | --- |
+| [Convert](scripts/agent-ready/convert.sh) | Generates harness files and [adapters](adapters/) from one source |
+| [Install](scripts/agent-ready/install.sh) | Auto-detects installed tools and installs skills |
+| [Check](scripts/agent-ready/check_standard.py) | Checks this repository against the agent-ready standard |
+| [Original convert](scripts/convert.sh) | Converts agency agent markdown files into tool-specific formats under `integrations/` |
+| [Original install](scripts/install.sh) | Installs converted or native agents into detected or named tools |
+| [Lint agents](scripts/lint-agents.sh) | Validates agent markdown frontmatter and structure |
 
-**Result**: Ship faster with specialized expertise at every stage.
+### Plugins
 
----
+| Harness | File |
+| --- | --- |
+| Claude Code | [.claude-plugin/plugin.json](.claude-plugin/plugin.json) |
+| Codex CLI and Codex app | [plugin.json](plugin.json), [.codex-plugin/plugin.json](.codex-plugin/plugin.json) |
+| Cursor | [.cursor-plugin/plugin.json](.cursor-plugin/plugin.json) |
+| Gemini CLI | [gemini-extension.json](gemini-extension.json) |
+| Antigravity | [.antigravity-plugin/plugin.json](.antigravity-plugin/plugin.json) |
+| Hermes | [adapters/hermes/plugin/plugin.yaml](adapters/hermes/plugin/plugin.yaml) |
 
-### Scenario 2: Marketing Campaign Launch
+Other existing documents: [CONTRIBUTING.md](CONTRIBUTING.md), [integrations/README.md](integrations/README.md), [NVIDIA-COMPAT.md](NVIDIA-COMPAT.md), [examples/](examples/), [strategy/](strategy/).
 
-**Your Team**:
-1. 📝 **Content Creator** - Develop campaign content
-2. 🐦 **Twitter Engager** - Twitter strategy and execution
-3. 📸 **Instagram Curator** - Visual content and stories
-4. 🤝 **Reddit Community Builder** - Authentic community engagement
-5. 📊 **Analytics Reporter** - Track and optimize performance
-
-**Result**: Multi-channel coordinated campaign with platform-specific expertise.
-
----
-
-### Scenario 3: Enterprise Feature Development
-
-**Your Team**:
-1. 👔 **Senior Project Manager** - Scope and task planning
-2. 💎 **Senior Developer** - Complex implementation
-3. 🎨 **UI Designer** - Design system and components
-4. 🧪 **Experiment Tracker** - A/B test planning
-5. 📸 **Evidence Collector** - Quality verification
-6. 🔍 **Reality Checker** - Production readiness
-
-**Result**: Enterprise-grade delivery with quality gates and documentation.
-
----
-
-### Scenario 5: Paid Media Account Takeover
-
-**Your Team**:
-
-1. 📋 **Paid Media Auditor** - Comprehensive account assessment
-2. 📡 **Tracking & Measurement Specialist** - Verify conversion tracking accuracy
-3. 💰 **PPC Campaign Strategist** - Redesign account architecture
-4. 🔍 **Search Query Analyst** - Clean up wasted spend from search terms
-5. ✍️ **Ad Creative Strategist** - Refresh all ad copy and extensions
-6. 📊 **Analytics Reporter** (Support Division) - Build reporting dashboards
-
-**Result**: Systematic account takeover with tracking verified, waste eliminated, structure optimized, and creative refreshed — all within the first 30 days.
-
----
-
-### Scenario 4: Full Agency Product Discovery
-
-**Your Team**: All 8 divisions working in parallel on a single mission.
-
-See the **[Nexus Spatial Discovery Exercise](examples/nexus-spatial-discovery.md)** -- a complete example where 8 agents (Product Trend Researcher, Backend Architect, Brand Guardian, Growth Hacker, Support Responder, UX Researcher, Project Shepherd, and XR Interface Architect) were deployed simultaneously to evaluate a software opportunity and produce a unified product plan covering market validation, technical architecture, brand strategy, go-to-market, support systems, UX research, project execution, and spatial UI design.
-
-**Result**: Comprehensive, cross-functional product blueprint produced in a single session. [More examples](examples/).
-
----
-
-## 🤝 Contributing
+### 🤝 Contributing
 
 We welcome contributions! Here's how you can help:
 
@@ -441,65 +576,190 @@ Have you used these agents successfully? Share your story in the [Discussions](h
 
 ---
 
-## 📖 Agent Design Philosophy
+### 🗺️ Roadmap
 
-Each agent is designed with:
-
-1. **🎭 Strong Personality**: Not generic templates - real character and voice
-2. **📋 Clear Deliverables**: Concrete outputs, not vague guidance
-3. **✅ Success Metrics**: Measurable outcomes and quality standards
-4. **🔄 Proven Workflows**: Step-by-step processes that work
-5. **💡 Learning Memory**: Pattern recognition and continuous improvement
-
----
-
-## 🎁 What Makes This Special?
-
-### Unlike Generic AI Prompts:
-- ❌ Generic "Act as a developer" prompts
-- ✅ Deep specialization with personality and process
-
-### Unlike Prompt Libraries:
-- ❌ One-off prompt collections
-- ✅ Comprehensive agent systems with workflows and deliverables
-
-### Unlike AI Tools:
-- ❌ Black box tools you can't customize
-- ✅ Transparent, forkable, adaptable agent personalities
+- [ ] Interactive agent selector web tool
+- [x] Multi-agent workflow examples -- see [examples/](examples/)
+- [x] Multi-tool integration scripts (Claude Code, GitHub Copilot, Antigravity, Gemini CLI, OpenCode, OpenClaw, Cursor, Aider, Windsurf, Qwen Code)
+- [ ] Video tutorials on agent design
+- [ ] Community agent marketplace
+- [ ] Agent "personality quiz" for project matching
+- [ ] "Agent of the Week" showcase series
 
 ---
 
-## 🎨 Agent Personality Highlights
+### 🌐 Community Translations & Localizations
 
-> "I don't just test your code - I default to finding 3-5 issues and require visual proof for everything."
->
-> -- **Evidence Collector** (Testing Division)
+Community-maintained translations and regional adaptations. These are independently maintained -- see each repo for coverage and version compatibility.
 
-> "You're not marketing on Reddit - you're becoming a valued community member who happens to represent a brand."
->
-> -- **Reddit Community Builder** (Marketing Division)
+| Language | Maintainer | Link | Notes |
+|----------|-----------|------|-------|
+| 🇨🇳 简体中文 (zh-CN) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 100 translated agents + 9 China-market originals |
+| 🇨🇳 简体中文 (zh-CN) | [@dsclca12](https://github.com/dsclca12) | [agent-teams](https://github.com/dsclca12/agent-teams) | Independent translation with Bilibili, WeChat, Xiaohongshu localization |
 
-> "Every playful element must serve a functional or emotional purpose. Design delight that enhances rather than distracts."
->
-> -- **Whimsy Injector** (Design Division)
-
-> "Let me add a celebration animation that reduces task completion anxiety by 40%"
->
-> -- **Whimsy Injector** (during a UX review)
+Want to add a translation? Open an issue and we'll link it here.
 
 ---
 
-## 📊 Stats
+### 🔗 Related Resources
 
-- 🎭 **144 Specialized Agents** across 12 divisions
-- 📝 **10,000+ lines** of personality, process, and code examples
-- ⏱️ **Months of iteration** from real-world usage
-- 🌟 **Battle-tested** in production environments
-- 💬 **50+ requests** in first 12 hours on Reddit
+- [awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) — Community-maintained OpenClaw agent collection (derived from this repo)
 
 ---
 
-## 🔌 Multi-Tool Integrations
+
+## Getting Started
+
+Prerequisites: Git and Bash for the original convert and install scripts. The conversion and installation scripts require Python 3.10 or later.
+
+Clone the repository. Private repositories require the user's existing GitHub access.
+
+    git clone https://github.com/ClawKingAI/agency-agents.git
+    cd agency-agents
+
+Opening the cloned repository in an agent needs no extra installation: the active harness files are already included. To use its skills elsewhere, preview and run the installer:
+
+    bash scripts/agent-ready/install.sh --list
+    bash scripts/agent-ready/install.sh --dry-run
+    bash scripts/agent-ready/install.sh
+
+The installer auto-detects tools. Select one tool with --tool followed by its name, or install into another project with --project /path/to/project. It stops instead of overwriting different existing files.
+
+Regenerate all harness files after changing [agent-ready.json](agent-ready.json), [AGENTS.md](AGENTS.md), or a skill:
+
+    bash scripts/agent-ready/convert.sh
+    bash scripts/agent-ready/convert.sh --check
+
+### Claude Code
+
+Open this folder and start Claude Code; it reads [CLAUDE.md](CLAUDE.md). To install the skills for your user:
+
+    bash scripts/agent-ready/install.sh --tool claude-code
+
+To install as a plugin:
+
+    claude plugin marketplace add ClawKingAI/agency-agents
+    claude plugin install agency-agents@agency-agents-marketplace
+
+The original README also documents copying agents to `~/.claude/agents/` and running `./scripts/install.sh --tool claude-code`. See [integrations/claude-code/README.md](integrations/claude-code/README.md).
+
+### Codex CLI
+
+Open this folder and start Codex; it reads [AGENTS.md](AGENTS.md) and discovers skills in [.agents/skills](.agents/skills/). To install the skills for your user:
+
+    bash scripts/agent-ready/install.sh --tool codex
+
+To register this repository as a plugin marketplace:
+
+    codex plugin marketplace add ClawKingAI/agency-agents
+
+### Codex app
+
+Codex app and the ChatGPT desktop app use the same project instructions and skills. Open this repository, or run:
+
+    bash scripts/agent-ready/install.sh --tool codex-app
+
+Alternatively, restart the desktop app after opening a repository that contains [.agents/plugins/marketplace.json](.agents/plugins/marketplace.json), then choose the plugin from the Plugins Directory.
+
+### Cursor
+
+Open this folder in Cursor; it reads [AGENTS.md](AGENTS.md) and [.cursor/rules/agent-ready.mdc](.cursor/rules/agent-ready.mdc). To install the skills for your user:
+
+    bash scripts/agent-ready/install.sh --tool cursor
+
+The original README documents project-scoped Cursor rules from `./scripts/install.sh --tool cursor`. See [integrations/cursor/README.md](integrations/cursor/README.md).
+
+### Gemini CLI
+
+Open this folder; Gemini CLI reads [GEMINI.md](GEMINI.md). From the repository root, install the extension or the skills:
+
+    gemini extensions install .
+    bash scripts/agent-ready/install.sh --tool gemini-cli
+
+Choose one of these installation methods.
+
+The original README documents generating Gemini files with `./scripts/convert.sh --tool gemini-cli` before `./scripts/install.sh --tool gemini-cli`. See [integrations/gemini-cli/README.md](integrations/gemini-cli/README.md).
+
+### Antigravity
+
+Open this folder in Antigravity; it reads [AGENTS.md](AGENTS.md) and discovers [.agents/skills](.agents/skills/). To install the whole repository as a plugin, or install only its skills:
+
+    agy plugin install .
+    bash scripts/agent-ready/install.sh --tool antigravity
+
+Choose one of these installation methods.
+
+The original README documents `./scripts/install.sh --tool antigravity`. See [integrations/antigravity/README.md](integrations/antigravity/README.md).
+
+### Hermes
+
+Launch Hermes inside this repository and trust its project skills when prompted:
+
+    hermes skills trust
+
+To install the skills for your user:
+
+    bash scripts/agent-ready/install.sh --tool hermes
+
+### OpenClaw
+
+Use this repository as an OpenClaw workspace to load its [AGENTS.md](AGENTS.md) and [skills](skills/), or copy the skills into your existing OpenClaw workspace:
+
+    bash scripts/agent-ready/install.sh --tool openclaw
+
+For a custom workspace, add --project /path/to/workspace. The installer does not replace an existing OpenClaw identity or personality.
+
+The original README documents generating OpenClaw workspaces with `./scripts/convert.sh --tool openclaw` and installing them with `./scripts/install.sh --tool openclaw`. See [integrations/openclaw/README.md](integrations/openclaw/README.md) and [NVIDIA-COMPAT.md](NVIDIA-COMPAT.md).
+
+### OpenCode
+
+Open this folder in OpenCode; it reads [AGENTS.md](AGENTS.md) and [opencode.json](opencode.json). To install the skills for your user:
+
+    bash scripts/agent-ready/install.sh --tool opencode
+
+The original README documents project-scoped OpenCode agents from `./scripts/install.sh --tool opencode`. See [integrations/opencode/README.md](integrations/opencode/README.md).
+
+### Any agent
+
+Tell the agent: "Read AGENTS.md at the root of this repository and follow its loading order." An agent that supports Agent Skills but was not detected can use:
+
+    bash scripts/agent-ready/install.sh --tool any
+
+### Other agents
+
+GitHub Copilot, Windsurf, Cline, Continue, Roo Code, Aider and Zed also have instruction files. Install into another project by naming the tool:
+
+    bash scripts/agent-ready/install.sh --tool copilot --project /path/to/project
+
+Aider loads its instructions with aider --read CONVENTIONS.md.
+
+The original README also documents Copilot, Aider, Windsurf, and Qwen Code install commands. See [docs/original-readme.md](docs/original-readme.md) and [integrations/README.md](integrations/README.md).
+
+### Use this repository
+
+Browse an agent file from the roster, then activate it in your harness. Original first-use path from the previous README:
+
+```bash
+# Copy agents to your Claude Code directory
+cp -r agency-agents/* ~/.claude/agents/
+
+# Now activate any agent in your Claude Code sessions:
+# "Hey Claude, activate Frontend Developer mode and help me build a React component"
+```
+
+Original multi-tool path:
+
+```bash
+./scripts/convert.sh
+./scripts/install.sh
+./scripts/install.sh --tool cursor
+```
+
+## Compatibility
+
+Compatibility below means the repository ships the file format documented by that harness. Runtime testing of these harnesses has not been performed in this change. The original README documents integrations for Claude Code, GitHub Copilot, Antigravity, Gemini CLI, OpenCode, Cursor, Aider, Windsurf, OpenClaw, and Qwen Code.
+
+### 🔌 Multi-Tool Integrations
 
 The Agency works natively with Claude Code, and ships conversion + install scripts so you can use the same agents across every major agentic coding tool.
 
@@ -776,44 +1036,57 @@ When you add new agents or edit existing ones, regenerate all integration files:
 
 ---
 
-## 🗺️ Roadmap
 
-- [ ] Interactive agent selector web tool
-- [x] Multi-agent workflow examples -- see [examples/](examples/)
-- [x] Multi-tool integration scripts (Claude Code, GitHub Copilot, Antigravity, Gemini CLI, OpenCode, OpenClaw, Cursor, Aider, Windsurf, Qwen Code)
-- [ ] Video tutorials on agent design
-- [ ] Community agent marketplace
-- [ ] Agent "personality quiz" for project matching
-- [ ] "Agent of the Week" showcase series
+| Agent harness | Instructions | Skills or packaging |
+| --- | --- | --- |
+| Claude Code | [CLAUDE.md](CLAUDE.md) | [.claude/skills](.claude/skills/), [.claude-plugin/plugin.json](.claude-plugin/plugin.json) |
+| Codex CLI | [AGENTS.md](AGENTS.md) | [.agents/skills](.agents/skills/), [.codex-plugin/plugin.json](.codex-plugin/plugin.json) |
+| Codex app | [AGENTS.md](AGENTS.md) | [.agents/skills](.agents/skills/), [.agents/plugins/marketplace.json](.agents/plugins/marketplace.json) |
+| Cursor | [.cursor/rules/agent-ready.mdc](.cursor/rules/agent-ready.mdc) | [.cursor-plugin/plugin.json](.cursor-plugin/plugin.json) |
+| Gemini CLI | [GEMINI.md](GEMINI.md) | [gemini-extension.json](gemini-extension.json) |
+| Antigravity | [AGENTS.md](AGENTS.md) | [.antigravity-plugin/plugin.json](.antigravity-plugin/plugin.json) |
+| Hermes Agent | [AGENTS.md](AGENTS.md) | [.agents/skills](.agents/skills/), [Hermes plugin](adapters/hermes/plugin/plugin.yaml) |
+| OpenClaw | [AGENTS.md](AGENTS.md) | [skills](skills/) |
+| OpenCode | [AGENTS.md](AGENTS.md) | [opencode.json](opencode.json) |
+| Any agent | [AGENTS.md](AGENTS.md) | [plugin.json](plugin.json) |
+| GitHub Copilot | [.github/copilot-instructions.md](.github/copilot-instructions.md) | [Project installer](scripts/agent-ready/install.sh) |
+| Windsurf | [.windsurf/rules/agent-ready.md](.windsurf/rules/agent-ready.md) | [Project installer](scripts/agent-ready/install.sh) |
+| Cline | [.clinerules/agent-ready.md](.clinerules/agent-ready.md) | [Project installer](scripts/agent-ready/install.sh) |
+| Continue | [.continue/rules/agent-ready.md](.continue/rules/agent-ready.md) | [Project installer](scripts/agent-ready/install.sh) |
+| Roo Code | [.roo/rules/agent-ready.md](.roo/rules/agent-ready.md) | [Project installer](scripts/agent-ready/install.sh) |
+| Aider | [CONVENTIONS.md](CONVENTIONS.md) | [Project installer](scripts/agent-ready/install.sh) |
+| Zed | [AGENTS.md](AGENTS.md) | [Adapter documentation](adapters/README.md) |
 
----
+## Commercial Services and Pro Version
 
-## 🌐 Community Translations & Localizations
+- Commercial services: [BLANK: ask David: Does this agency-agents repository offer any commercial services?]
+- Pro version: [BLANK: ask David: Is there a Pro version of this repository, and what does it include?]
+- Pricing: [BLANK: ask David: What approved price, if any, applies to this repository? The repository itself states the MIT license and does not state a price.]
+- Contact: [BLANK: ask David: What approved commercial contact should be listed?]
 
-Community-maintained translations and regional adaptations. These are independently maintained -- see each repo for coverage and version compatibility.
+## Six-Skill Orchestration
 
-| Language | Maintainer | Link | Notes |
-|----------|-----------|------|-------|
-| 🇨🇳 简体中文 (zh-CN) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 100 translated agents + 9 China-market originals |
-| 🇨🇳 简体中文 (zh-CN) | [@dsclca12](https://github.com/dsclca12) | [agent-teams](https://github.com/dsclca12/agent-teams) | Independent translation with Bilibili, WeChat, Xiaohongshu localization |
+This repository can be used within the single-business workflow described in [ORCHESTRATION.md](ORCHESTRATION.md). That workflow keeps one shared business profile and connects Voice ID DNA, Audience ID DNA, Messaging DNA, RightLead, SourceCut and Vision Skillz Studio.
 
-Want to add a translation? Open an issue and we'll link it here.
+[BLANK: ask David: Which input does this agency-agents repository take from the six-skill workflow, and which output does it provide?]
 
----
+## Safety and Fact Rules
 
-## 🔗 Related Resources
+Use only facts, prices, reviews, and numbers the owner gives you. If something is missing, leave it clearly marked blank and ask the owner for it. Don't make anything up. Never invent customer quotes, testimonials, ratings, user counts, awards, or logos. Fabricated reviews are illegal.
 
-- [awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) — Community-maintained OpenClaw agent collection (derived from this repo)
+Nothing is sent, posted, published or purchased without the owner's explicit approval. Do not include secrets or personal information. Check finished deliverables on a phone-sized screen.
 
----
+## License
 
-## 📜 License
+### 📜 License
 
 MIT License - Use freely, commercially or personally. Attribution appreciated but not required.
 
 ---
 
-## 🙏 Acknowledgments
+See [LICENSE](LICENSE). The license file records the MIT License, Copyright (c) 2025 AgentLand Contributors.
+
+### 🙏 Acknowledgments
 
 What started as a Reddit thread about AI agent specialization has grown into something remarkable — **147 agents across 12 divisions**, supported by a community of contributors from around the world. Every agent in this repo exists because someone cared enough to write it, test it, and share it.
 
@@ -821,7 +1094,7 @@ To everyone who has opened a PR, filed an issue, started a Discussion, or simply
 
 ---
 
-## 💬 Community
+### 💬 Community
 
 - **GitHub Discussions**: [Share your success stories](https://github.com/msitarzewski/agency-agents/discussions)
 - **Issues**: [Report bugs or request features](https://github.com/msitarzewski/agency-agents/issues)
@@ -830,15 +1103,8 @@ To everyone who has opened a PR, filed an issue, started a Discussion, or simply
 
 ---
 
-## 🚀 Get Started
 
-1. **Browse** the agents above and find specialists for your needs
-2. **Copy** the agents to `~/.claude/agents/` for Claude Code integration
-3. **Activate** agents by referencing them in your Claude conversations
-4. **Customize** agent personalities and workflows for your specific needs
-5. **Share** your results and contribute back to the community
-
----
+Original README footer:
 
 <div align="center">
 
@@ -849,3 +1115,4 @@ To everyone who has opened a PR, filed an issue, started a Discussion, or simply
 Made with ❤️ by the community, for the community
 
 </div>
+

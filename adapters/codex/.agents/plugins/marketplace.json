@@ -1,0 +1,20 @@
+{
+  "name": "agency-agents-marketplace",
+  "interface": {
+    "displayName": "The Agency"
+  },
+  "plugins": [
+    {
+      "name": "agency-agents",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
